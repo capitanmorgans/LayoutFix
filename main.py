@@ -27,8 +27,6 @@ def convert_layout(text):
             message += chars_dict.get(char, char)
     return message
 
-assert
-
 add_hotkey('shift+capslock', buffer)
 wait()
 
